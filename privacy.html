@@ -95,7 +95,7 @@
 <body>
   <div class="container">
     <h1>拾光待办 (ChronoTodo) 隐私政策</h1>
-    <div class="update-date">生效日期：2026 年 10 月 2 日 | 最后更新：2026 年 10 月 19 日 | Updated October 19, 2026</div>
+    <div class="update-date">生效日期：2026 年 10 月 2 日 | 最后更新：2026 年 12 月 11 日 | Updated December 11, 2026</div>
 
     <div class="highlight-box">
       <strong><a href="account-deletion.html">Request account and data deletion / 申请删除账号及数据</a></strong>
@@ -104,7 +104,7 @@
 
     <section id="android-privacy-1-2" aria-labelledby="android-privacy-1-2-title" lang="en">
       <h2 id="android-privacy-1-2-title">Android 1.2 and later — Privacy Policy / Android 1.2 及后续版本隐私说明</h2>
-      <p>Developer: 曾浩 (Zeng Hao). Updated October 19, 2026. This section applies to Android 1.2.0 and later releases that include the features described here, starting with 1.2.0 (9). It takes precedence over the general sections below for these Android releases. The separate Android 1.0.0 (4) section continues to apply only to that older local-only build. Android does not use Apple iCloud.</p>
+      <p>Developer: 曾浩 (Zeng Hao). Updated October 19, 2026 (for 1.4.0 additions, Huawei AppGallery Android Sentry disablement, and removal of exact-alarm permission, also see <a href="#daily-execution-1-4">1.4.0 Daily Execution, Cloud Sync v2 &amp; Channel Disclosures</a> below). This section applies to Android 1.2.0 and later releases that include the features described here, starting with 1.2.0 (9). It takes precedence over the general sections below for these Android releases. The separate Android 1.0.0 (4) section continues to apply only to that older local-only build. Android does not use Apple iCloud.</p>
       <ul>
         <li><strong>Local use without an account.</strong> Local tasks, important dates and Pomodoro timers do not require registration or sign-in. Task titles, notes, categories, dates, subtasks, completion state, recurrence and reminder settings are stored locally by default. Local Pomodoro history and preferences are outside the current cross-platform sync scope. System widgets and notifications may display task text according to your settings.</li>
         <li><strong>Optional email account and reminders.</strong> If you request a one-time verification code, the identity service receives your email address and language and sends the code through the email delivery provider. Successful verification creates or signs you into an account. The service stores the email address, account identifier, verification and session validation records for authentication, account management and abuse prevention; email/IP-derived rate-limit records support security. Device session credentials use system secure storage. This identity processing can occur even while cloud sync is off. If you separately enable email reminders for an important date, the reminder service stores the selected event title, Gregorian/lunar date, recurrence, reminder time, time zone and language and sends reminders to your verified address through the delivery provider. Signing in does not automatically subscribe every event to email reminders; signing out does not cancel existing reminders.</li>
@@ -116,7 +116,7 @@
       </ul>
       <div lang="zh-CN">
         <h3>Android 1.2 及后续版本适用说明</h3>
-        <p>开发者为曾浩（Zeng Hao），更新日期为 2026 年 10 月 19 日。本节适用于从 1.2.0（9）起包含下述功能的 Android 1.2 及后续版本，并优先于下方通用章节；独立保留的 Android 1.0.0（4）本地版说明仅适用于该旧版本。Android 不接入 Apple iCloud。</p>
+        <p>开发者为曾浩（Zeng Hao），更新日期为 2026 年 10 月 19 日（1.4.0 新增功能、华为应用市场 Android 渠道关闭远端崩溃诊断及移除精确闹钟权限请一并参见下方<a href="#daily-execution-1-4">《1.4.0 每日执行助手、拾光云 v2 与渠道专项说明》</a>）。本节适用于从 1.2.0（9）起包含下述功能的 Android 1.2 及后续版本，并优先于下方通用章节；独立保留的 Android 1.0.0（4）本地版说明仅适用于该旧版本。Android 不接入 Apple iCloud。</p>
         <ul>
           <li><strong>本地功能免账号。</strong>本地待办、重要日子和番茄计时无需注册登录。任务标题、备注、分类、日期、子任务、完成状态、重复及提醒设置默认保存在设备本地；本地番茄历史和偏好不在当前跨平台同步范围内。系统小组件与通知可能按设置显示任务文字。</li>
           <li><strong>邮箱账号与邮件提醒均可选。</strong>主动申请一次性验证码时，身份服务会接收邮箱和语言，并通过邮件服务商发送验证码；验证成功后创建或登录账号。服务保存邮箱、账号标识、验证码与会话校验记录，用于认证、账号管理和防滥用；由邮箱/IP 派生的限流记录用于安全控制。设备会话凭据使用系统安全存储。即使云同步关闭，这些身份处理仍会在你主动使用账号功能时发生。另行为重要日子开启邮件提醒后，提醒服务保存所选事件标题、公历/农历日期、重复规则、提醒时间、时区和语言，通过邮件服务商向本人验证邮箱发送提醒。登录不会自动为所有事件订阅邮件；退出登录也不会取消已有提醒。</li>
@@ -125,6 +125,48 @@
           <li><strong>关闭诊断。</strong>在「设置 → 诊断与反馈 → 允许诊断采集」关闭，保存成功后下次启动沿用。关闭会阻断新的诊断出站，并尝试停止 SDK、清理待发及本地记录；若提示保存或清理失败，请重试。已经发出的数据不能撤回，关闭开关或清除本地记录不会删除 Sentry 已收到的记录；拒绝诊断仍可使用本地功能。</li>
           <li><strong>权限与传输。</strong>联网权限用于上述可选在线服务；通知、精确闹钟、开机恢复和振动权限用于本地提醒，拒绝通知或精确闹钟权限仍可管理本地任务。不申请通讯录、位置、相机、麦克风或系统日历读取权限。账号、提醒、云同步 API 均要求 HTTPS、拒绝 HTTP 且不跟随重定向；有效 Sentry 配置也要求 HTTPS。这不代表静态存储加密或获得独立安全认证。</li>
           <li><strong>删除与保留。</strong>无论是否开启同步，均可在应用内删除邮箱账号，或<a href="account-deletion.html">通过邮件手动申请删除账号及关联数据</a>。范围包括服务账号、相关验证码与会话记录、邮件提醒订阅与投递记录，以及账号关联的云端数据、设备、变更历史和快照。本机副本、独立 Apple iCloud 数据、第三方诊断记录及历史备份需分别处理。生产备份、安全/限流记录和服务商记录的保留及清理规则尚待运营确认，不承诺固定保留或完成期限，也不承诺立即清除所有副本。申请步骤与边界见删除页。</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 1.3 AI 辅助与日历生态（离线智能输入、可选云端 AI、.ics 导出/订阅）说明；适用包含该功能的版本。 -->
+    <section id="ai-calendar-1-3" aria-labelledby="ai-calendar-1-3-title" lang="en">
+      <h2 id="ai-calendar-1-3-title">AI Assist &amp; Calendar Ecosystem (1.3 and later) / 1.3 AI 辅助与日历生态说明</h2>
+      <p lang="en">This section applies to releases from 1.3.0 that include the features described here. Smart input and local calendar export below run fully offline; cloud AI and cloud feed features are optional and off by default.</p>
+      <ul lang="en">
+        <li><strong>Smart input and local .ics export are fully offline.</strong> Quick-add smart sentence recognition (on-device parsing of date, time, priority, category and recurrence tokens) and local .ics calendar export run 100% on this device without any network access and without requesting system calendar read or write permission. Whether task notes are included in a local export is your choice and off by default.</li>
+        <li><strong>Optional AI task breakdown and text extraction.</strong> These features only send the user-submitted task text after an explicit user trigger and consent, over HTTPS to the ChronoTodo AI service. The server does not persist the task text and does not use it for model training; only per-account daily usage counts are kept for quota control. Alternatively, you can configure your own API key (BYOK) endpoint in settings — in that case the text goes only to your configured OpenAI-compatible endpoint and never passes through the official service, and the key is stored in system secure storage.</li>
+        <li><strong>Optional cloud calendar .ics subscription feed.</strong> Disabled by default; a read-only feed link is issued only after you explicitly create it in settings. Feed link credentials are stored server-side in hashed form only (the plaintext token appears once at creation). You can rotate (reset) or revoke the feed anytime; revocation takes effect immediately.</li>
+      </ul>
+      <div lang="zh-CN">
+        <h3>1.3 AI 辅助与日历生态适用说明（中文）</h3>
+        <p>本节适用于 1.3.0 起包含下述功能的版本。智能输入与本机日历导出完全离线；云端 AI 与云端订阅均为可选功能，默认关闭。</p>
+        <ul>
+          <li><strong>智能输入与本机 .ics 导出完全离线。</strong>快速添加的智能语句识别（日期、时间、优先级、分类、重复词元的本机解析）与本机 .ics 日历导出 100% 在设备本地完成，不联网，也不申请系统日历读写权限。本机导出是否包含任务备注由您选择，默认不包含。</li>
+          <li><strong>可选 AI 任务拆解与文本提取。</strong>仅当您明确触发并同意后，所提交的任务文本才经 HTTPS 发送到 ChronoTodo AI 服务；服务端不保存任务文本，也不将其用于模型训练，仅保留按账号的每日用量计数用于配额控制。您也可在设置中配置自带 API Key（BYOK）端点，此时文本仅发送到您配置的 OpenAI 兼容端点、不经官方服务，密钥保存在系统安全存储中。</li>
+          <li><strong>可选云端 .ics 日历订阅。</strong>默认关闭，仅在您于设置中显式创建后签发只读订阅链接；服务端仅以哈希摘要形式保存链接凭据（明文令牌只在签发时出现一次）。您可随时重置或吊销订阅，吊销立即生效。</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 1.4.0 每日执行助手、拾光云 v2、同步诊断与华为 Android/鸿蒙渠道专项说明 -->
+    <section id="daily-execution-1-4" aria-labelledby="daily-execution-1-4-title" lang="en">
+      <h2 id="daily-execution-1-4-title">1.4.0 Daily Execution Assistant, Cloud Sync v2 &amp; Channel Disclosures / 1.4.0 每日执行助手、拾光云 v2 与渠道专项说明</h2>
+      <p lang="en">Effective December 11, 2026. This section applies to version 1.4.0 and later across supported platforms and takes precedence over earlier channel notes where updated.</p>
+      <ul lang="en">
+        <li><strong>Daily Execution Assistant (offline-first).</strong> Task execution estimates, deadline flags, Today Plans, replanning previews and Next Step one-off focus sessions are stored locally and work fully offline using rule-based planning without an account.</li>
+        <li><strong>Optional Daily Execution AI suggestions (independent consent).</strong> Calling <code>/v1/ai/execution</code> (or your BYOK HTTPS endpoint) for Today Plan, Replan or Next Step suggestions requires an independent task-context consent toggle and never silently reuses 1.3.0 AI consent. Only selected task titles, estimates, plan context and opt-in note excerpts are sent after you actively request suggestions; your full database is never scanned, nothing is modified before you accept, and the official server neither retains submitted task text nor uses it for model training.</li>
+        <li><strong>Cross-device sync v2 &amp; manual sync diagnostics.</strong> When iCloud (Apple platforms) or ChronoTodo Cloud Sync (v2 protocol) is explicitly enabled, task execution estimates and daily plans sync alongside tasks, categories and important dates, with explicit conflict resolution instead of silent overwrites. The in-app Sync Diagnostics screen never probes networks on launch; only when you tap the manual check button does it send credential-free HTTPS HEAD probes (Apple platforms check Apple CloudKit + <code>api.coolzeng.cn</code>; Android, HarmonyOS and other non-Apple platforms check <code>api.coolzeng.cn</code> only).</li>
+        <li><strong>HarmonyOS &amp; Huawei AppGallery (Android) 1.4.0 channel commitments.</strong> Both HarmonyOS and Huawei AppGallery Android builds disable remote crash diagnostics (Sentry) at compile time and runtime, present the bundled offline Privacy Policy on first launch, on the email sign-in screen and in About, and display the MIIT App filing number (<code>粤ICP备2025491173号-2A</code>). Starting from Android 1.4.0, local reminders use <code>inexactAllowWhileIdle</code> and no longer declare or request <code>SCHEDULE_EXACT_ALARM</code>.</li>
+      </ul>
+      <div lang="zh-CN">
+        <h3>1.4.0 每日执行助手、拾光云 v2 与渠道专项说明（中文）</h3>
+        <p>更新与生效日期：2026 年 12 月 11 日。本节适用于 1.4.0 及后续版本；涉及渠道能力更新之处优先于上文旧版条款。</p>
+        <ul>
+          <li><strong>每日执行助手（本地离线优先）。</strong>任务执行估时、截止性质、今日计划草稿、计划重排预览与下一步一次性专注均保存在本机数据库，手工与规则规划均可免登录离线运行。</li>
+          <li><strong>可选每日执行 AI 建议（独立上下文授权）。</strong>调用官方 <code>/v1/ai/execution</code>（或用户自配 BYOK HTTPS 端点）获取今日计划、重排或下一步建议时，设有独立的任务上下文授权弹窗与设置开关，不静默复用 1.3.0 旧授权。仅在您主动触发并同意后，发送当前所选任务标题、估时、计划上下文及您主动勾选的备注摘要，不会读取整个任务库，未点击采纳前不修改本地待办；官方 AI 服务端不留存任务正文，不用于模型训练。</li>
+          <li><strong>跨设备同步 v2 与手动同步诊断。</strong>开启 Apple iCloud（Apple 平台）或主动启用「拾光云同步」（v2 协议）后，任务执行估时与今日计划随待办、分类与重要日子同步，并发冲突由用户明确选择保留版本。应用内「同步诊断」页启动时不自动发网；仅手动点击探测时发起无凭据、禁重定向的只读 HTTPS HEAD 检测（Apple 端探测 CloudKit 与 <code>api.coolzeng.cn</code>；Android、鸿蒙及其他非 Apple 端仅探测 <code>api.coolzeng.cn</code>）。</li>
+          <li><strong>鸿蒙与华为应用市场 Android 1.4.0 渠道专项承诺。</strong>鸿蒙与华为应用市场 Android 渠道均在编译期与运行期硬性关闭远端崩溃诊断（不启用 Sentry），在首次启动、邮箱登录页与「关于」页提供可离线阅读的内置隐私政策，并在「关于」页展示工信部 APP 备案号（<code>粤ICP备2025491173号-2A</code>）。自 Android 1.4.0 起，本地提醒统一采用非精确唤醒调度，不再声明或申请精确闹钟权限（<code>SCHEDULE_EXACT_ALARM</code>）。</li>
         </ul>
       </div>
     </section>
@@ -163,7 +205,7 @@
 
     <section id="harmonyos-privacy-1-2" aria-labelledby="harmonyos-privacy-1-2-title">
       <h2 id="harmonyos-privacy-1-2-title">鸿蒙 1.2.0 版本适用说明</h2>
-      <p>开发者：曾浩。以下说明更新于 2026 年 10 月 17 日。鸿蒙 1.1.0 是单机版本，不提供邮箱账号和云同步；下述邮箱身份与云同步说明仅适用于包含该功能的 1.2.0 及后续版本。本页其他章节中的 Apple iCloud 说明只适用于提供该功能的 Apple 平台；鸿蒙版本不接入 Apple iCloud，也不启用 Sentry 诊断服务。</p>
+      <p>开发者：曾浩。以下说明更新于 2026 年 10 月 17 日（1.3.0 AI/日历与 1.4.0 每日执行助手、拾光云 v2 及同步诊断请一并参见上方<a href="#daily-execution-1-4">《1.4.0 每日执行助手、拾光云 v2 与渠道专项说明》</a>）。鸿蒙 1.1.0 是单机版本，不提供邮箱账号和云同步；下述邮箱身份与云同步说明仅适用于包含该功能的 1.2.0 及后续版本。本页其他章节中的 Apple iCloud 说明只适用于提供该功能的 Apple 平台；鸿蒙版本不接入 Apple iCloud，也不启用 Sentry 诊断服务。</p>
       <p><strong>本地数据与用途：</strong>任务标题、备注、日期、分类、优先级、子任务、重复及提醒设置用于管理待办，保存在设备本地数据库中。番茄时钟设置、当前阶段、截止时间、完成记录和可选关联任务用于计时恢复与统计，也保存在本机；最近完成记录最多保留 1000 项。</p>
       <p>重要日子的名称、公历或中国农历日期、重复、置顶和提醒偏好保存在本地。番茄、待办和重要日子提醒由鸿蒙系统提醒服务在本机处理，需通知授权，实际投递受系统权限、提醒权益和设备设置影响；通知可能显示任务或日子标题，请按需要管理锁屏展示。</p>
       <p><strong>邮箱身份与云同步（主动启用）：</strong>提供该功能的鸿蒙 1.2.0 及后续版本可使用邮箱验证码验证身份并主动启用拾光云同步。启用后，分类、待办和重要日子会传输并存储于开发者管理的云同步服务，用于跨设备同步；删除会同步传播，同步不是独立备份。从未启用云同步时不上传业务内容；停用同步不会删除此前已上传的数据。发起邮箱验证时，身份服务会处理并保存验证邮箱及验证码校验记录；验证成功后保存账号和会话校验摘要，用于身份认证、撤销会话及账号删除，与是否启用业务同步无关。账号会话使用系统安全存储，不以明文保存。当前鸿蒙版本不提供重要日子邮件提醒；验证邮件仅用于你明确发起的账号验证。</p>
